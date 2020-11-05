@@ -6,7 +6,9 @@ This wiki page will guide you through getting `aow` working on your system.
   - [Cargo](#cargo)
   - [Build from source](#build-from-source)
 - OS
-  - [Windows](#windows)
+  - [Windows](#windows-chocolatey)
+  - [Linux](#linux)
+  - [Mac](#mac)
 
 # Universal
 
@@ -40,4 +42,34 @@ cargo run --release -- start
 # OS
 
 ## Windows (chocolatey)
+
+// TODO: Add it to chocolatey
+
+You can always download the binary (`tar.gz`) for your OS from the [release](https://github.com/KaustubhPatange/aow/releases) section > extract it into a folder & add the directory to the `PATH` environment variable.
+
+## Linux
+
+For Linux, there is no special store you have the following methods to install from.
+
+// TODO: Add it to snap store
+
+- Go to [release](https://github.com/KaustubhPatange/aow/releases) section & download the latest `.deb` package.
+- Install via dpkg.
+
+```
+sudo dpkg -i adb-wifi-linux.deb
+```
+
+You can always download the binary (`tar.gz`) for your OS from the [release](https://github.com/KaustubhPatange/aow/releases) section & add it to your `PATH`. Following command will add the binary to `PATH` considering the binary is extracted into a folder called `aow`.
+
+```
+export PATH="$HOME/Downloads/aow:$PATH"
+```
+
+## Mac
+
+// TODO: Add installation for Homebrew
+
+You can always download the binary (`tar.gz`) for your OS from the [release](https://github.com/KaustubhPatange/aow/releases) section > extract it into a folder & add the folder to your `/etc/paths`.
+
 
