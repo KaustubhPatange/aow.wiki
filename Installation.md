@@ -68,7 +68,10 @@ export PATH="$HOME/Downloads/aow:$PATH"
 
 ## Mac
 
-// TODO: Add installation for Homebrew
+```
+brew tap adb-over-wifi/aow
+brew install aow
+```
 
 You can always download the binary (`tar.gz`) for your OS from the [release](https://github.com/KaustubhPatange/aow/releases) section > extract it into a folder & add the folder to your `/etc/paths`.
 
