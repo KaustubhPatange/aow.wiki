@@ -57,7 +57,7 @@ For Linux, there is no special store you have the following methods to install f
 - Install via dpkg.
 
 ```
-sudo dpkg -i adb-wifi-linux.deb
+sudo dpkg -i aow-linux.deb
 ```
 
 You can always download the binary (`tar.gz`) for your OS from the [release](https://github.com/KaustubhPatange/aow/releases) section & add it to your `PATH`. Following command will add the binary to `PATH` considering the binary is extracted into a folder called `aow`.
