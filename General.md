@@ -24,6 +24,6 @@ TL;DR _story mode detected_,
 
 I'm an Android developer so it's obvious that writing codes/tests, debugging them is part of it. The coding part can't be fully automated (let's hope robots don't take over) you still have to learn new things & implement 'em according to your need. For debugging, Android studio provides great tools like my favorite **Memory profiler** & debug your app on an emulator or a real device.
 
-The issue with the real device I faced (not technical) is I have a bunch of cables (related to hardware I use every day) besides my setup having another one just for connecting my device to the desktop doesn't fit for me! Although I can use the normal way of connecting but having a tool that has abstracted these implementations saves me from typing those same commands over & over again.
+The issue with the real device I faced (not technical) is I have a bunch of cables (related to hardware I use every day) besides my setup having another one just for connecting my device to the desktop doesn't LGTM! Although I can use the normal way of connecting but having a tool that has abstracted these implementations saves me from typing those same commands over & over again.
 
 The answer is simple, optimization of time that's it. I Hope Android 11 (if I happened to buy one such device) solves this problem with wireless debugging.
