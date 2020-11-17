@@ -43,7 +43,9 @@ cargo run --release -- start
 
 ## Windows (chocolatey)
 
-// TODO: Add it to chocolatey (Edit: published but verification needed)
+```
+choco install aow --version 0.1.0
+```
 
 You can always download the binary (`tar.gz`) for your OS from the [release](https://github.com/KaustubhPatange/aow/releases) section > extract it into a folder & add the directory to the `PATH` environment variable.
 
