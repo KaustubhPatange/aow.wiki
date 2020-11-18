@@ -1,4 +1,4 @@
-_This is the list of commands as per version `0.1.2`_.
+_These are the list of commands as per version `0.1.2`_.
 
 ```
 ADB Over Wifi (aow) - A command line tool to connect devices over wifi (requires ADB).
