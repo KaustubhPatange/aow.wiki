@@ -13,11 +13,10 @@ Options:
       -v, --version        Prints the current version of tool
       -h, --help           Prints this help message.
       snap [file-path]     Take a screenshot. Optionally, you can specify a path to save it otherwise
-                           the program will open native save dialog to save the file.
+                           the program will open native save dialog (windows only) to save the file.
       dlk, deeplink [url]  Fires a deeplink with the "url".
 
 Examples:
       aow
       aow -d
-
 ```
