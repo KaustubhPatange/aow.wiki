@@ -43,8 +43,10 @@ cargo run --release -- start
 
 ## Windows (chocolatey)
 
+Note: Approving package on [Chocolatey](https://chocolatey.org/packages/aow/#versionhistory) takes a couple of days to be available for public downloads. In case you see any release version on Github as pending approval on Chocolatey you should download the standalone binary (`tar.gz`) from [release](https://github.com/KaustubhPatange/aow/releases) section & replace it with the one located here `C:\ProgramData\chocolatey\lib\aow`.
+
 ```
-choco install aow --version 0.1.0
+choco install aow
 ```
 
 You can always download the binary (`tar.gz`) for your OS from the [release](https://github.com/KaustubhPatange/aow/releases) section > extract it into a folder & add the directory to the `PATH` environment variable.
